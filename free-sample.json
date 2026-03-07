@@ -1,0 +1,22 @@
+{
+  "hello": {
+    "hits": 0,
+    "known": false,
+    "lastMatch": null,
+    "lastRevision": null,
+    "reviewCount": 0,
+    "streak": 0,
+    "translation": "olá",
+    "word": "hello"
+  },
+  "world": {
+    "hits": 0,
+    "known": false,
+    "lastMatch": null,
+    "lastRevision": null,
+    "reviewCount": 0,
+    "streak": 0,
+    "translation": "mundo",
+    "word": "world"
+  }
+}
